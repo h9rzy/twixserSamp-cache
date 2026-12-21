@@ -1,0 +1,6 @@
+{
+  "versionCode": 11,
+  "versionName": "1.1.0",
+  "apkUrl": "https://YOUR-DOMAIN.example/twixser/TwixserRP-1.1.0.apk",
+  "changelog": "- Список серверов из servers.json\n- Проверка обновлений\n- Новости из news.json"
+}
